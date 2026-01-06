@@ -1,0 +1,9 @@
+{
+  "id": "wazuhCriticalMonitor",
+  "version": "1.0.0",
+  "opensearchDashboardsVersion": "2.19.3",
+  "server": true,
+  "ui": true,
+  "requiredPlugins": ["navigation", "uiActions", "data","discover"],
+  "optionalPlugins": []
+}

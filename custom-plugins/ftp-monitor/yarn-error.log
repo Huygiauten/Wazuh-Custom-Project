@@ -1,0 +1,62 @@
+Arguments: 
+  /home/huypq/.nvm/versions/node/v18.19.0/bin/node /home/huypq/.cache/node/corepack/yarn/1.22.19/bin/yarn.js install --non-interactive --ignore-engines
+
+PATH: 
+  /home/huypq/OpenSearch-Dashboards-2.19.3/plugins/ftp-monitor/node_modules/.bin:/home/huypq/OpenSearch-Dashboards-2.19.3/plugins/node_modules/.bin:/home/huypq/OpenSearch-Dashboards-2.19.3/node_modules/.bin:/home/huypq/node_modules/.bin:/home/node_modules/.bin:/node_modules/.bin:/home/huypq/.nvm/versions/node/v18.19.0/bin:/tmp/yarn--1767024239593-0.9791710347431211:/home/huypq/OpenSearch-Dashboards-2.19.3/node_modules/.bin:/home/huypq/.config/yarn/link/node_modules/.bin:/home/huypq/OpenSearch-Dashboards-2.19.3/node_modules/.bin:/home/huypq/.yarn/bin:/home/huypq/.nvm/versions/node/v18.19.0/libexec/lib/node_modules/npm/bin/node-gyp-bin:/home/huypq/.nvm/versions/node/v18.19.0/lib/node_modules/npm/bin/node-gyp-bin:/home/huypq/.nvm/versions/node/v18.19.0/bin/node_modules/npm/bin/node-gyp-bin:/home/huypq/.nvm/versions/node/v18.19.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+
+Yarn version: 
+  1.22.19
+
+Node version: 
+  18.19.0
+
+Platform: 
+  linux x64
+
+Trace: 
+  Error: https://registry.yarnpkg.com/@opensearch-project%2fopensearch-dashboards-plugin-helpers: Not found
+      at params.callback [as _callback] (/home/huypq/.cache/node/corepack/yarn/1.22.19/lib/cli.js:66145:18)
+      at self.callback (/home/huypq/.cache/node/corepack/yarn/1.22.19/lib/cli.js:140890:22)
+      at Request.emit (node:events:517:28)
+      at Request.<anonymous> (/home/huypq/.cache/node/corepack/yarn/1.22.19/lib/cli.js:141862:10)
+      at Request.emit (node:events:517:28)
+      at IncomingMessage.<anonymous> (/home/huypq/.cache/node/corepack/yarn/1.22.19/lib/cli.js:141784:12)
+      at Object.onceWrapper (node:events:631:28)
+      at IncomingMessage.emit (node:events:529:35)
+      at endReadableNT (node:internal/streams/readable:1400:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+
+npm manifest: 
+  {
+  
+    "name": "ftp-monitor",
+  
+    "version": "1.0.0",
+  
+    "opensearchDashboards": {
+  
+      "version": "2.19.3"
+  
+    },
+  
+    "scripts": {
+  
+      "build": "opensearch-dashboards-plugin-helpers build",
+  
+      "plugin_helpers": "opensearch-dashboards-plugin-helpers"
+  
+    },
+  
+    "devDependencies": {
+  
+      "@opensearch-project/opensearch-dashboards-plugin-helpers": "2.19.3"
+  
+    }
+  
+  }
+
+yarn manifest: 
+  No manifest
+
+Lockfile: 
+  No lockfile

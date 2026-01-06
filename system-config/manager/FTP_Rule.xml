@@ -1,0 +1,65 @@
+
+<group name="ftp_monitor">
+
+
+
+  <rule id="100700" level="0">
+
+    <decoded_as>custom_iis_ftp</decoded_as>
+
+    <description>Custom IIS FTP Log Base Rule</description>
+
+  </rule>
+
+
+
+  <rule id="100710" level="10">
+
+    <if_sid>100700</if_sid>
+
+    <field name="ftp_command">STOR</field>
+
+    <description>FTP Monitor: Suspicious File Upload detected from $(srcip) to $(dstip). File: $(url)</description>
+
+    <mitre>
+
+      <id>T1105</id>
+
+    </mitre>
+
+  </rule>
+
+
+
+  <rule id="100711" level="7">
+
+    <if_sid>100700</if_sid>
+
+    <field name="ftp_command">RETR</field>
+
+    <description>FTP Monitor: File Download detected from $(srcip). File: $(url)</description>
+
+    <mitre>
+
+      <id>T1048</id>
+
+    </mitre>
+
+  </rule>
+
+
+
+  <rule id="100712" level="3">
+
+    <if_sid>100700</if_sid>
+
+    <field name="ftp_command">USER|PASS</field>
+
+    <description>FTP Monitor: Session Activity from $(srcip)</description>
+
+  </rule>
+
+
+
+</group>
+

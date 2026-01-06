@@ -1,0 +1,21 @@
+{
+
+  "name": "ftp-monitor",
+
+  "version": "1.0.0",
+
+  "opensearchDashboards": {
+
+    "version": "2.19.3"
+
+  },
+
+  "scripts": {
+
+    "build": "osd-plugin-helpers build"
+
+  },
+
+  "dependencies": {}
+
+}

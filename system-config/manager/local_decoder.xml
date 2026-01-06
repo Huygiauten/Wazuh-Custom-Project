@@ -1,0 +1,19 @@
+
+<decoder name="custom_iis_ftp">
+
+  <prematch>^\d\d\d\d-\d\d-\d\d\s+\d\d:\d\d:\d\d\s+\d+.\d+.\d+.\d+</prematch>
+
+</decoder>
+
+
+
+<decoder name="custom_iis_ftp_child">
+
+  <parent>custom_iis_ftp</parent>
+
+  <regex>^(\d+.\d+.\d+.\d+)\s+\S+\s+(\d+.\d+.\d+.\d+)\s+\d+\s+(\w+)\s+(\S+)</regex>
+
+  <order>srcip, dstip, ftp_command, url</order>
+
+</decoder>
+
